@@ -1,0 +1,13 @@
+.container-card {
+    background: cadetblue;
+    padding: 40px;
+    border: 2px solid black;
+    border-radius: 25px;
+}
+.image {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid black;
+
+}
